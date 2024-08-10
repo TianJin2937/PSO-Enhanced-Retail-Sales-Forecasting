@@ -1,0 +1,124 @@
+9.5s 1 <class 'pandas.core.frame.DataFrame'>
+9.5s 2 RangeIndex: 1017209 entries, 0 to 1017208
+9.5s 3 Data columns (total 18 columns):
+9.5s 4 #   Column                     Non-Null Count    Dtype
+9.5s 5 ---  ------                     --------------    -----
+9.5s 6 0   Store                      1017209 non-null  int64
+9.5s 7 1   DayOfWeek                  1017209 non-null  int64
+9.5s 8 2   Date                       1017209 non-null  object
+9.5s 9 3   Sales                      1017209 non-null  int64
+9.5s 10 4   Customers                  1017209 non-null  int64
+9.5s 11 5   Open                       1017209 non-null  int64
+9.5s 12 6   Promo                      1017209 non-null  int64
+9.5s 13 7   StateHoliday               1017209 non-null  object
+9.5s 14 8   SchoolHoliday              1017209 non-null  int64
+9.5s 15 9   StoreType                  1017209 non-null  object
+9.5s 16 10  Assortment                 1017209 non-null  object
+9.5s 17 11  CompetitionDistance        1014567 non-null  float64
+9.5s 18 12  CompetitionOpenSinceMonth  693861 non-null   float64
+9.5s 19 13  CompetitionOpenSinceYear   693861 non-null   float64
+9.5s 20 14  Promo2                     1017209 non-null  int64
+9.5s 21 15  Promo2SinceWeek            509178 non-null   float64
+9.5s 22 16  Promo2SinceYear            509178 non-null   float64
+9.5s 23 17  PromoInterval              509178 non-null   object
+9.5s 24 dtypes: float64(5), int64(8), object(5)
+9.5s 25 memory usage: 139.7+ MB
+34.8s 26 /tmp/ipykernel_18/751725973.py:1: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+34.8s 27 The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+34.8s 28 
+34.8s 29 For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+34.8s 30 
+34.8s 31 
+34.8s 32 inputs['CompetitionDistance'].fillna(max_distance, inplace=True)
+34.8s 33 /tmp/ipykernel_18/751725973.py:2: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+34.8s 34 The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+34.8s 35 
+34.8s 36 For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+34.8s 37 
+34.8s 38 
+34.8s 39 test_inputs['CompetitionDistance'].fillna(max_distance, inplace=True)
+34.9s 40 /tmp/ipykernel_18/2754397127.py:1: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+34.9s 41 The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+34.9s 42 
+34.9s 43 For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+34.9s 44 
+34.9s 45 
+34.9s 46 inputs['CompetitionDistance'].fillna(max_distance, inplace = True)
+34.9s 47 /tmp/ipykernel_18/2754397127.py:2: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+34.9s 48 The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+34.9s 49 
+34.9s 50 For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+34.9s 51 
+34.9s 52 
+34.9s 53 test_inputs['CompetitionDistance'].fillna(max_distance, inplace = True)
+37.8s 54 /opt/conda/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+37.8s 55 warnings.warn(
+43.0s 56 CPU times: user 8.35 s, sys: 86.1 ms, total: 8.43 s
+43.0s 57 Wall time: 2.3 s
+50.7s 58 0:[Promo<1] yes=1,no=2,missing=2
+50.7s 59 1:[StoreType_b<1] yes=3,no=4,missing=4
+50.7s 60 3:[Assortment_a<1] yes=7,no=8,missing=8
+50.7s 61 7:[CompetitionDistance<0.00448312238] yes=15,no=16,missing=16
+50.7s 62 15:leaf=223.091629
+50.7s 63 16:leaf=-263.189026
+50.7s 64 8:[WeekOfYear<0.921568632] yes=17,no=18,missing=18
+50.7s 65 17:leaf=-467.055237
+50.7s 66 18:leaf=-83.930191
+50.7s 67 4:[CompetitionDistance<0.015822785] yes=9,no=10,missing=10
+50.7s 68 9:[CompetitionDistance<0.0117352316] yes=19,no=20,missing=20
+50.7s 69 19:leaf=654.354065
+50.7s 70 20:leaf=3492.14575
+50.7s 71 10:[DayOfWeek_7<1] yes=21,no=22,missing=22
+50.7s 72 21:leaf=-187.357132
+50.7s 73 22:leaf=877.194702
+50.7s 74 2:[DayOfWeek_1<1] yes=5,no=6,missing=6
+50.7s 75 5:[Month<1] yes=11,no=12,missing=12
+50.7s 76 11:[StoreType_b<1] yes=23,no=24,missing=24
+50.7s 77 23:leaf=208.808884
+50.7s 78 24:leaf=1208.23828
+50.7s 79 12:[Day<0.200000003] yes=25,no=26,missing=26
+50.7s 80 25:leaf=668.335449
+50.7s 81 26:leaf=1160.14038
+50.7s 82 6:[Month<1] yes=13,no=14,missing=14
+50.7s 83 13:[CompetitionDistance<0.00276898732] yes=27,no=28,missing=28
+50.7s 84 27:leaf=1261.60889
+50.7s 85 28:leaf=752.922729
+50.7s 86 14:[Day<0.0666666701] yes=29,no=30,missing=30
+50.7s 87 29:leaf=1315.05725
+50.7s 88 30:leaf=1974.37244
+50.7s 89 
+56.4s 90 Train RMSE: 2394.8867245524934, Validation RMSE: 2462.8360496769883
+58.7s 91 Train RMSE: 2401.2406384878614, Validation RMSE: 2450.412210788476
+61.0s 92 Train RMSE: 2411.8926798093644, Validation RMSE: 2391.5910868526794
+63.3s 93 Train RMSE: 2347.002399625332, Validation RMSE: 2439.3327073738474
+65.4s 94 Train RMSE: 2397.846194846173, Validation RMSE: 2466.512201654716
+70.5s 95 Train RMSE: 2363.8000812740106, Validation RMSE: 2383.5307425347
+73.9s 96 Train RMSE: 1867.3208677716946, Validation RMSE: 1882.0828937061983
+81.9s 97 Train RMSE: 1187.4055536425851, Validation RMSE: 1200.2113201700126
+100.7s 98 Train RMSE: 913.671839423193, Validation RMSE: 931.0538693299517
+105.9s 99 Train RMSE: 2391.582352116215, Validation RMSE: 2402.781572649825
+113.2s 100 Train RMSE: 1415.3164175882978, Validation RMSE: 1423.7815753627635
+127.8s 101 Train RMSE: 669.3147097493903, Validation RMSE: 778.0879155772234
+133.5s 102 Train RMSE: 2787.4442132675276, Validation RMSE: 2802.8235718029805
+138.6s 103 Train RMSE: 2191.2752449379755, Validation RMSE: 2208.738897286205
+143.5s 104 Train RMSE: 1534.8881570190047, Validation RMSE: 1548.1542241992697
+148.5s 105 Train RMSE: 1132.4147359827064, Validation RMSE: 1143.9212221029277
+154.5s 106 Train RMSE: 1153.5192960110091, Validation RMSE: 1165.7670818333363
+165.7s 107 Train RMSE: 2725.849620698755, Validation RMSE: 2736.6954946929823
+272.9s 108 CPU times: user 6min 58s, sys: 663 ms, total: 6min 58s
+272.9s 109 Wall time: 1min 46s
+278.3s 110 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+278.3s 111 warn(
+278.3s 112 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+278.3s 113 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+279.0s 114 [NbConvertApp] Writing 2012248 bytes to __notebook__.ipynb
+281.1s 115 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+281.1s 116 warn(
+281.1s 117 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+281.1s 118 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+282.5s 119 [NbConvertApp] Support files will be in __results___files/
+282.5s 120 [NbConvertApp] Making directory __results___files
+282.5s 121 [NbConvertApp] Making directory __results___files
+282.5s 122 [NbConvertApp] Making directory __results___files
+282.5s 123 [NbConvertApp] Making directory __results___files
+282.5s 124 [NbConvertApp] Writing 425481 bytes to __results__.html

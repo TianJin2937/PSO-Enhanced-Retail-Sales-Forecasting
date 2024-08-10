@@ -1,0 +1,17 @@
+8.7s 1 /kaggle/input/rossmann-store-sales/sample_submission.csv
+8.7s 2 /kaggle/input/rossmann-store-sales/store.csv
+8.7s 3 /kaggle/input/rossmann-store-sales/train.csv
+8.7s 4 /kaggle/input/rossmann-store-sales/test.csv
+226.9s 5 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+226.9s 6 warn(
+226.9s 7 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+226.9s 8 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+227.4s 9 [NbConvertApp] Writing 194407 bytes to __notebook__.ipynb
+229.1s 10 /opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+229.1s 11 warn(
+229.1s 12 [NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.
+229.2s 13 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+230.2s 14 [NbConvertApp] Support files will be in __results___files/
+230.2s 15 [NbConvertApp] Making directory __results___files
+230.2s 16 [NbConvertApp] Making directory __results___files
+230.2s 17 [NbConvertApp] Writing 342982 bytes to __results__.html
